@@ -120,3 +120,10 @@ include provisions for unrestricted public sharing.
 ## License
 
 MIT
+
+## V3 revision analyses (August 2026)
+
+- `consolidation/`: resting-alpha consolidation analyses (`alpha_consolidation.py`), the consolidation figure (`make_figure.py`), exploratory 64-channel topography (`topography.py`, `robust_topo.py`), the per-subject alpha table (`alpha_table.csv`), and printed outputs.
+- `reanalysis/`: the eLORETA evoked band-limited source analysis (`reward_eloreta.py`) and its uniform 1000-permutation rerun (`reward_eloreta_1000.py`), the Figure 4 estimand audit (`fig4_estimand_check.py`), and the pre-reward baseline probes (`selection_probe.py`, `long_iri_tail.py`), with printed outputs.
+
+These files correspond to the bioRxiv v3 revision.

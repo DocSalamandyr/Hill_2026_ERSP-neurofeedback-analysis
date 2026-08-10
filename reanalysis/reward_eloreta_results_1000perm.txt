@@ -1,0 +1,21 @@
+==================================================================
+REWARD-LOCKED eLORETA SOURCE RERUN, 1000 PERMS ALL FOUR TESTS (audit ERSP-A002)
+ico5 | 1000 perms | full-pool noise cov | SMR=(12.0, 15.0) Beta=(15.0, 18.0)
+==================================================================
+SMR n=16 Beta n=8 | 64 channels
+
+Building source space + BEM + forward (ico5) ...
+  source space: 20484 vertices
+
+Loading evokeds + accumulating full-pool noise covariance ...
+  pooled noise cov from 9282840 baseline samples, 24 subjects
+
+--- depth weighting = 0.8 ---
+  [SMR band, depth 0.8] 39 clusters, 0 sig (p<.05), min p=0.7850, largest cluster=27 verts
+  [Beta band, depth 0.8] 32 clusters, 0 sig (p<.05), min p=0.8240, largest cluster=18 verts
+
+--- depth weighting = 0.0 ---
+  [SMR band, depth 0.0] 39 clusters, 0 sig (p<.05), min p=0.7850, largest cluster=27 verts
+  [Beta band, depth 0.0] 32 clusters, 0 sig (p<.05), min p=0.8240, largest cluster=18 verts
+
+Total runtime 182s

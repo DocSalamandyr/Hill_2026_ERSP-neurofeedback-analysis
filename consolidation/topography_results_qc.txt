@@ -1,0 +1,23 @@
+ROBUST TOPOGRAPHY (QC-filtered, from saved change scores)
+QC ceiling: drop recordings with max|Δ| > 100.0 uV^2
+Kept 25/38 recordings (dropped 13 as artifact outliers)
+After QC: SMR n=9, Beta n=3, Sham n=13
+
+SMR-vs-Sham spatial cluster test: 2 clusters, 0 significant (p<0.05); min p = 0.0815
+   cluster p=0.0815: [np.str_('Pz'), np.str_('C2'), np.str_('C4'), np.str_('CP4'), np.str_('CP2'), np.str_('P2'), np.str_('P4')]
+
+Top SMR-minus-Sham alpha-change channels (uV^2), QC-clean:
+   P4    +20.41
+   P6    +17.40
+   PO3   +16.87
+   POz   +16.23
+   PO4   +15.50
+   P2    +15.20
+   P3    +13.26
+   Pz    +11.67
+   PO7   +9.50
+   P8    +8.95
+
+C3 SMR-Sham Δ: +5.07 | C4: +6.00 | Pz: +11.67
+
+Wrote /Users/andrew/development/research/cauldron/papers/smr-alpha-consolidation/analysis/out/fig2_topography_qc.png

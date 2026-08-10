@@ -1,0 +1,40 @@
+THRESHOLD-SELECTION PROBE v3, BAND-MATCHED (windows: base -100..0, erd 200..800, tail 1200..1500 ms)
+Every contrast compares active and sham in the SAME band at the SAME channel.
+rows: 112
+
+Group x band x channel means (dB):
+  c3_beta  beta C3: sel_elev=-0.28  erd_tail=+0.66  erd_base=+0.93  (n=8)
+  c3_beta  beta C4: sel_elev=-0.43  erd_tail=+0.64  erd_base=+1.07  (n=8)
+  c3_smr   smr  C3: sel_elev=-0.01  erd_tail=+1.01  erd_base=+1.02  (n=8)
+  c3_smr   smr  C4: sel_elev=-0.17  erd_tail=+1.04  erd_base=+1.20  (n=8)
+  c4_smr   smr  C3: sel_elev=+0.01  erd_tail=+0.90  erd_base=+0.89  (n=8)
+  c4_smr   smr  C4: sel_elev=+0.19  erd_tail=+0.95  erd_base=+0.76  (n=8)
+  sham     beta C3: sel_elev=-0.59  erd_tail=+0.67  erd_base=+1.26  (n=16)
+  sham     beta C4: sel_elev=-0.52  erd_tail=+0.67  erd_base=+1.19  (n=16)
+  sham     smr  C3: sel_elev=-0.28  erd_tail=+0.96  erd_base=+1.25  (n=16)
+  sham     smr  C4: sel_elev=-0.34  erd_tail=+0.89  erd_base=+1.22  (n=16)
+
+Band-matched contrasts, baseline-referenced ERD (sanity):
+  c3_smr vs sham (smr band, C3): active +1.02 dB (n=8) vs sham +1.25 dB (n=16); g=-0.82, p=0.0621
+  c3_beta vs sham (beta band, C3): active +0.93 dB (n=8) vs sham +1.26 dB (n=16); g=-1.20, p=0.0087
+  c4_smr vs sham (smr band, C4): active +0.76 dB (n=8) vs sham +1.22 dB (n=16); g=-1.29, p=0.0053
+
+Band-matched contrasts, selection elevation:
+  c3_smr vs sham (smr band, C3): active -0.01 dB (n=8) vs sham -0.28 dB (n=16); g=+0.85, p=0.0532
+  c3_beta vs sham (beta band, C3): active -0.28 dB (n=8) vs sham -0.59 dB (n=16); g=+1.01, p=0.0240
+  c4_smr vs sham (smr band, C4): active +0.19 dB (n=8) vs sham -0.34 dB (n=16); g=+1.36, p=0.0036
+
+Band-matched contrasts, tail-referenced ERD:
+  c3_smr vs sham (smr band, C3): active +1.01 dB (n=8) vs sham +0.96 dB (n=16); g=+0.19, p=0.6494
+  c3_beta vs sham (beta band, C3): active +0.66 dB (n=8) vs sham +0.67 dB (n=16); g=-0.05, p=0.8982
+  c4_smr vs sham (smr band, C4): active +0.95 dB (n=8) vs sham +0.89 dB (n=16); g=+0.23, p=0.5929
+
+
+Reading guide: a positive active-vs-sham selection elevation
+confirms and quantifies the biased reference. If the
+tail-referenced ERD contrast stays negative and reliable, the
+post-reward suppression goes below the ongoing level and is not
+explained by regression to the mean alone. Caveat: the tail can
+contain the next reward's criterion period (median IRI about 2 s),
+biasing it upward in active groups; a matched pseudo-event control
+on the raw recordings remains the definitive test.

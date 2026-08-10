@@ -1,0 +1,66 @@
+====================================================================
+SMR RESTING-ALPHA CONSOLIDATION — added analyses (standalone paper)
+Pipeline=minimal  Condition=ECPRE  alpha_fixed=(8.0, 13.0)  IAF band=IAF+/-2.0Hz
+====================================================================
+Rows: 153  subjects: 40  by group: {'C3_Beta': 8, 'C3_SMR': 8, 'C4_SMR': 8, 'Sham': 16}
+
+[IAF] mean IAF (Hz) by group (ECPRE, all sessions):
+   C3_Beta  10.08 Hz (SD 0.72)
+   C3_SMR   10.12 Hz (SD 1.01)
+   C4_SMR   10.23 Hz (SD 0.81)
+   Sham     9.94 Hz (SD 1.02)
+
+[IAF-as-outcome  (iaf ~ group*session)]  n_obs=143  n_subj=40
+   C3_SMR   x Session  beta=+0.147  p=0.0882
+   C4_SMR   x Session  beta=-0.021  p=0.8077
+   C3_Beta  x Session  beta=-0.031  p=0.7131
+
+[FIXED 8-13Hz alpha @ C3]  n_obs=153  n_subj=40
+   C3_SMR   x Session  beta=+1.188  p=0.0082
+   C4_SMR   x Session  beta=+0.921  p=0.0399
+   C3_Beta  x Session  beta=-0.357  p=0.4145
+
+[FIXED 8-13Hz alpha @ C3] S6 - S1 change vs Sham (Cohen's d):
+   C3_SMR   mean_chg=+6.65 (n=7)  d=+1.32
+   C4_SMR   mean_chg=+4.89 (n=7)  d=+0.95
+   C3_Beta  mean_chg=-2.46 (n=8)  d=-0.28
+
+[FIXED 8-13Hz alpha @ C4]  n_obs=153  n_subj=40
+   C3_SMR   x Session  beta=+0.853  p=0.0853
+   C4_SMR   x Session  beta=+0.616  p=0.2124
+   C3_Beta  x Session  beta=+0.060  p=0.9016
+
+[FIXED 8-13Hz alpha @ C4] S6 - S1 change vs Sham (Cohen's d):
+   C3_SMR   mean_chg=+3.00 (n=7)  d=+0.68
+   C4_SMR   mean_chg=+2.98 (n=7)  d=+0.67
+   C3_Beta  mean_chg=+0.43 (n=8)  d=+0.25
+
+[IAF-ANCHORED alpha @ C3]  n_obs=143  n_subj=40
+   C3_SMR   x Session  beta=+1.212  p=0.0060
+   C4_SMR   x Session  beta=+1.096  p=0.0133
+   C3_Beta  x Session  beta=+0.040  p=0.9249
+
+[IAF-ANCHORED alpha @ C3] S6 - S1 change vs Sham (Cohen's d):
+   C3_SMR   mean_chg=+6.00 (n=7)  d=+1.48
+   C4_SMR   mean_chg=+4.96 (n=7)  d=+1.10
+   C3_Beta  mean_chg=-1.21 (n=8)  d=+0.06
+
+[IAF-ANCHORED alpha @ C4]  n_obs=143  n_subj=40
+   C3_SMR   x Session  beta=+0.614  p=0.1827
+   C4_SMR   x Session  beta=+0.459  p=0.3214
+   C3_Beta  x Session  beta=+0.302  p=0.5008
+
+[IAF-ANCHORED alpha @ C4] S6 - S1 change vs Sham (Cohen's d):
+   C3_SMR   mean_chg=+2.68 (n=7)  d=+0.69
+   C4_SMR   mean_chg=+2.96 (n=7)  d=+0.71
+   C3_Beta  mean_chg=+2.03 (n=8)  d=+0.38
+
+[FIXED 8-13Hz alpha @ C3] individual trajectories & responder analysis (C3):
+   C3_SMR   S1/S3/S5/S6 = 10.00 / 10.57 / 10.83 / 15.11
+            responders (positive slope): 7/8
+   C4_SMR   S1/S3/S5/S6 = 14.09 / 15.53 / 18.11 / 17.28
+            responders (positive slope): 6/8
+   C3_Beta  S1/S3/S5/S6 = 21.14 / 18.27 / 18.06 / 18.68
+            responders (positive slope): 4/8
+   Sham     S1/S3/S5/S6 = 11.86 / 10.49 / 11.84 / 10.53
+            responders (positive slope): 7/16

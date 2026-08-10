@@ -1,0 +1,36 @@
+FIGURE 4 ESTIMAND CHECK  (ECPRE S6 minus S1; ERD mean of sessions 1,3,5,6)
+active subjects considered: 24
+sign note: ERD is negative dB; stronger-ERD-goes-with-larger-increase is r < 0 on signed values
+per-subject table: /Users/andrew/development/research/.claude/worktrees/upbeat-napier-fbaa84/cauldron/reanalysis/fig4_estimand/out/per_subject_values.csv
+
+[A original code: C3 ERD vs SMR-band delta mean(C3,C4)]  n=22
+  pooled Pearson r=+0.540  R^2=0.292  p=0.0094
+  pooled Spearman rho=+0.641  p=0.0013
+  group-mean-centered r=+0.452  p=0.0348
+    c3_beta  n=8  r=+0.263  p=0.5299
+    c3_smr   n=7  r=+0.549  p=0.2021
+    c4_smr   n=7  r=+0.734  p=0.0604
+
+[B as stated: trained-site ERD vs alpha delta at trained channel]  n=22
+  pooled Pearson r=+0.275  R^2=0.076  p=0.2155
+  pooled Spearman rho=+0.338  p=0.1237
+  group-mean-centered r=+0.073  p=0.7453
+    c3_beta  n=8  r=-0.120  p=0.7770
+    c3_smr   n=7  r=-0.220  p=0.6350
+    c4_smr   n=7  r=+0.669  p=0.1002
+
+[C as stated, C3 outcome: trained-site ERD vs alpha delta at C3]  n=22
+  pooled Pearson r=+0.166  R^2=0.028  p=0.4607
+  pooled Spearman rho=+0.169  p=0.4526
+  group-mean-centered r=-0.047  p=0.8367
+    c3_beta  n=8  r=-0.120  p=0.7770
+    c3_smr   n=7  r=-0.220  p=0.6350
+    c4_smr   n=7  r=+0.152  p=0.7447
+
+[D minimal fix: C3 ERD vs alpha delta at C3]  n=22
+  pooled Pearson r=+0.164  R^2=0.027  p=0.4668
+  pooled Spearman rho=+0.186  p=0.4078
+  group-mean-centered r=-0.070  p=0.7568
+    c3_beta  n=8  r=-0.120  p=0.7770
+    c3_smr   n=7  r=-0.220  p=0.6350
+    c4_smr   n=7  r=+0.074  p=0.8746
